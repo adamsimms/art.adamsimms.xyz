@@ -8,9 +8,9 @@
 		"tail": "wrangler tail"
 	},
 	"dependencies": {
-		"postal-mime": "^2.4.3"
+		"postal-mime": "^2.7.6"
 	},
 	"devDependencies": {
-		"wrangler": "^4.150.0"
+		"wrangler": "^4.171.1"
 	}
 }
