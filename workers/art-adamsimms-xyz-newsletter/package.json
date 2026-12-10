@@ -42,12 +42,12 @@
     }
   },
   "dependencies": {
-    "hono": "^4.13.11"
+    "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261021.1",
-    "@playwright/test": "^1.61.1",
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@playwright/test": "^1.65.2",
     "typescript": "5.9.3",
-    "wrangler": "4.150.0"
+    "wrangler": "4.171.1"
   }
 }
