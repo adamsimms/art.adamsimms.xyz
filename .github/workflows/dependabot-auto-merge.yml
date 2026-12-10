@@ -1,0 +1,50 @@
+# Merge Dependabot minor/patch PRs once every other check on the PR has passed.
+# It does not use GitHub auto-merge: without required checks, `gh pr merge --auto` merges at once.
+# If reviews are required by a ruleset, add Dependabot Integration 29110 as a bypass (pull_request).
+
+name: Dependabot auto-merge
+
+on:
+  pull_request:
+
+permissions:
+  contents: write
+  pull-requests: write
+  checks: read
+  actions: read
+
+jobs:
+  dependabot:
+    runs-on: ubuntu-latest
+    if: github.actor == 'dependabot[bot]'
+    steps:
+      - name: Dependabot metadata
+        id: metadata
+        uses: dependabot/fetch-metadata@v2
+        with:
+          github-token: "${{ secrets.GITHUB_TOKEN }}"
+
+      - name: Merge minor and patch updates
+        if: contains(fromJSON('["version-update:semver-minor","version-update:semver-patch"]'), steps.metadata.outputs.update-type)
+        run: |
+          sleep 30
+          for attempt in $(seq 1 40); do
+            # The "ok" prefix proves the checks were read. gh also exits non-zero while checks are pending.
+            result=$(gh pr checks "$PR_URL" --json bucket,workflow \
+              --jq "\"ok \" + ([.[] | select(.workflow != \"$WORKFLOW_NAME\") | .bucket] | unique | join(\" \"))" || true)
+            case "$result" in
+              "ok "*) ;;
+              *) echo "Could not read the PR's checks. Not merging."; exit 1 ;;
+            esac
+            case " ${result#ok } " in
+              *" fail "*|*" cancel "*) echo "Other checks failed ($result). Not merging."; exit 1 ;;
+              *" pending "*) sleep 30 ;;
+              *) gh pr merge --squash "$PR_URL"; exit 0 ;;
+            esac
+          done
+          echo "Timed out waiting for other checks. Not merging."
+          exit 1
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WORKFLOW_NAME: ${{ github.workflow }}
