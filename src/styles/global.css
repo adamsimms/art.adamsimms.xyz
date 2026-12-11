@@ -2798,101 +2798,102 @@ body:has(.work-hover) {
 	font-weight: 500;
 }
 
-.cv-layout {
+.cv-section {
 	display: grid;
-	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-	column-gap: 4.5rem;
-	row-gap: 0;
-	align-items: start;
+	grid-template-columns: 14rem minmax(0, 46rem);
+	column-gap: 4rem;
+	align-items: baseline;
+	padding: 1.75rem 0 4.5rem;
+	border-top: 1px solid var(--border);
 }
 
-.cv-col--credentials {
-	grid-column: 1;
-	grid-row: 1;
-}
-
-.cv-col--practice {
-	grid-column: 2;
-	grid-row: 1 / span 2;
-}
-
-.cv-elsewhere {
-	grid-column: 1;
-	grid-row: 2;
-}
-
-.cv-col > :first-child {
-	margin-top: 0;
-}
-
+/* One word per line while the heading sits in the margin */
 .cv h2 {
-	margin: var(--space-3xl) 0 var(--space-m);
-	padding-bottom: var(--space-2xs);
-	border-bottom: 1px solid var(--border);
+	width: min-content;
+	position: sticky;
+	top: 1.75rem;
+	translate: 0 -0.1em;
+	margin: 0;
 	color: var(--muted);
+	font-size: 0.8em;
 	font-weight: 600;
+	letter-spacing: 0.08em;
 }
 
-.cv-col > h2:first-child {
-	margin-top: 0;
+.cv-row {
+	display: grid;
+	align-items: start;
+	grid-template-columns: 6.5rem minmax(0, 1fr);
+	column-gap: 1.25rem;
+	line-height: 1.55;
 }
 
-.cv-elsewhere > h2:first-child {
-	margin-top: var(--space-3xl);
+/* A new year gets clearly more space than entries within one year */
+.cv-row + .cv-row {
+	margin-top: 2.25rem;
+}
+
+.cv-row + .cv-row:has(> .cv-year--repeat) {
+	margin-top: 1.25rem;
+}
+
+/* Small years, top-lined with the capitals of the entry title */
+.cv-year {
+	/* optical nudge so the digit tops meet the title capitals */
+	translate: 0 -0.1em;
+	color: var(--muted);
+	font-size: 0.8em;
+	/* same line box as the title: 1.55 / 0.8 */
+	line-height: 1.9375;
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.cv-year--repeat {
+	opacity: 0;
+}
+
+.cv-entry p {
+	margin: 0;
+}
+
+.cv-title {
+	font-weight: 500;
+}
+
+.cv-entry p,
+.cv-entry li {
+	text-wrap: pretty;
+}
+
+/* └ marker on sub-entries only (course lists) */
+.cv li::before {
+	content: '';
+	position: absolute;
+	left: 0.05rem;
+	top: 0.5em;
+	width: 0.24em;
+	height: 0.24em;
+	border-left: 1px solid var(--text);
+	border-bottom: 1px solid var(--text);
+}
+
+
+.cv-entry em {
+	font-style: normal;
 }
 
 .cv ul {
-	margin: 0 0 0;
+	margin: 0.6rem 0 0;
 	padding: 0;
 	list-style: none;
 }
 
 .cv li {
 	position: relative;
-	margin: 0 0 0.65rem;
-	padding: 0 0 0 1.05rem;
-	line-height: 1.45;
-}
-
-.cv li::before {
-	content: '';
-	position: absolute;
-	left: 0.05rem;
-	top: 0.42em;
-	width: 0.32em;
-	height: 0.32em;
-	border-left: 1px solid var(--text);
-	border-bottom: 1px solid var(--text);
-}
-
-/* Course lists under teaching: quieter nested markers */
-.cv p + ul {
-	margin: 0.15rem 0 1.35rem;
-	padding-left: 0.15rem;
-}
-
-.cv p + ul li {
-	margin-bottom: 0.35rem;
-	padding-left: 1rem;
-}
-
-.cv p + ul li::before {
-	width: 0.24em;
-	height: 0.24em;
-	top: 0.5em;
-}
-
-.cv p {
-	margin-bottom: 0.85rem;
-}
-
-.cv p:has(+ ul) {
-	margin-bottom: 0.35rem;
-}
-
-.cv em {
-	font-style: italic;
-	color: color-mix(in srgb, var(--text) 55%, var(--muted));
+	margin: 0 0 0.3rem;
+	padding: 0 0 0 1rem;
+	line-height: 1.55;
 }
 
 .cv-meta {
@@ -2901,8 +2902,9 @@ body:has(.work-hover) {
 }
 
 .cv a {
-	color: var(--text);
+	color: inherit;
 	text-decoration: underline;
+	text-decoration-color: color-mix(in srgb, currentColor 28%, transparent);
 	text-decoration-thickness: 1px;
 	text-underline-offset: 0.18em;
 	transition: color 0.45s cubic-bezier(0.22, 1, 0.36, 1);
@@ -2922,21 +2924,53 @@ body:has(.work-hover) {
 		padding: 0 1.25rem 3rem;
 	}
 
-	.cv-layout {
-		grid-template-columns: 1fr;
-		row-gap: 0;
+	/* Block layout so the heading can stick for the whole section */
+	.cv-section {
+		display: block;
+		padding: 0.75rem 0 3rem;
 	}
 
-	.cv-col--credentials,
-	.cv-col--practice,
-	.cv-elsewhere {
-		grid-column: auto;
-		grid-row: auto;
+	.cv h2 {
+		width: auto;
+		top: 0;
+		z-index: 1;
+		padding: 0.75rem 0;
+		margin-bottom: 0.5rem;
+		background: var(--bg);
 	}
 
-	.cv-col + .cv-col > h2:first-child,
-	.cv-col + .cv-elsewhere > h2:first-child {
-		margin-top: var(--space-xl);
+	.cv-row + .cv-row {
+		margin-top: 1.75rem;
+	}
+
+	.cv-row + .cv-row:has(> .cv-year--repeat) {
+		margin-top: 1rem;
+	}
+
+	.cv-row {
+		grid-template-columns: 4rem minmax(0, 1fr);
+		/* fits "2024-25" on one line */
+		column-gap: 0.75rem;
+	}
+
+	.cv-year {
+		text-align: left;
+	}
+}
+
+/* Very narrow phones: the year sits above its entry */
+@media (max-width: 359px) {
+	.cv-row {
+		grid-template-columns: minmax(0, 1fr);
+		row-gap: 0.15rem;
+	}
+
+	.cv-year--repeat {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
 	}
 }
 
@@ -2966,31 +3000,22 @@ body:has(.work-hover) {
 		color: var(--muted);
 	}
 
-	.body--cv .cv-layout {
-		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-		column-gap: 2.5rem;
+	.body--cv .cv-section {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		row-gap: var(--space-m);
 	}
 
-	.body--cv .cv-col--credentials {
-		grid-column: 1;
-		grid-row: 1;
-	}
-
-	.body--cv .cv-col--practice {
-		grid-column: 2;
-		grid-row: 1 / span 2;
-	}
-
-	.body--cv .cv-elsewhere {
-		grid-column: 1;
-		grid-row: 2;
+	.body--cv .cv h2 {
+		width: auto;
+		position: static;
 	}
 
 	.body--cv .cv h2 {
 		break-after: avoid;
 	}
 
-	.body--cv .cv li {
+	.body--cv .cv-row {
 		break-inside: avoid;
 	}
 }
