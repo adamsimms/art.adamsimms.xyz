@@ -1,0 +1,37 @@
+{
+	"alumniOf": [
+		{
+			"@type": "CollegeOrUniversity",
+			"name": "Concordia University",
+			"url": "https://www.concordia.ca/"
+		}
+	],
+	"hasCredential": [
+		{
+			"@type": "EducationalOccupationalCredential",
+			"name": "MFA, Studio Arts, Photography",
+			"credentialCategory": "degree",
+			"recognizedBy": {
+				"@type": "CollegeOrUniversity",
+				"name": "Concordia University",
+				"url": "https://www.concordia.ca/"
+			}
+		},
+		{
+			"@type": "EducationalOccupationalCredential",
+			"name": "BFA, Design Major, Photography Minor",
+			"credentialCategory": "degree",
+			"recognizedBy": {
+				"@type": "CollegeOrUniversity",
+				"name": "Concordia University",
+				"url": "https://www.concordia.ca/"
+			}
+		}
+	],
+	"award": [
+		"Concordia Merit Scholarship, Concordia University, 2016",
+		"Flash Forward Emerging Photographers, Magenta Foundation, 2013",
+		"Best of College Photography Finalist, Photographer’s Forum, 2011",
+		"Canadian Millennium Scholarship, Canada Millennium Scholarship Foundation, 2007–2009"
+	]
+}
