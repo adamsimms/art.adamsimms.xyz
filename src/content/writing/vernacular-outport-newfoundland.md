@@ -14,7 +14,7 @@ slug: vernacular-outport-newfoundland
 <figure id="fig-lead" class="writing-figure writing-figure--lead">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-lead.avif?v=1800" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-lead.jpg?v=1800" alt="Anderson, Gustav. “Woman and Three Young Girls on Hill Overlooking Curling.” The Rooms Archive, VA 14–80, Newfoundland Tourist Development Board Photograph C…" loading="eager" decoding="async" fetchpriority="high" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-lead.jpg?v=1800" alt="Woman and three young girls on a hill overlooking Curling, Newfoundland" loading="eager" decoding="async" fetchpriority="high" />
 </picture>
 
 <figcaption>Anderson, Gustav. “Woman and Three Young Girls on Hill Overlooking Curling.” The Rooms Archive, VA 14–80, Newfoundland Tourist Development Board Photograph Collection, 1939.</figcaption>
@@ -40,7 +40,7 @@ This report builds upon prior research I have undertaken to inform my work in ph
 <figure id="fig-1" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/work/cabin/01.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/work/cabin/01.jpg" alt="Fig. 1. Simms, Adam. “Cabin.” 2018." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/work/cabin/01.jpg" alt="Pine-panelled cabin nook in Montreal, Quebec, with a table, two chairs and a window showing a live video stream from Pinchard’s Island, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-1" class="fig-label">Fig. 1</a>. Simms, Adam. “Cabin.” 2018.</figcaption>
@@ -49,7 +49,7 @@ This report builds upon prior research I have undertaken to inform my work in ph
 <figure id="fig-2" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/work/mug-up/05.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/work/mug-up/05.jpg" alt="Fig. 2. Simms, Adam. “Still from Mug Up.” 2018." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/work/mug-up/05.jpg" alt="Two people drinking tea at a picnic table on a rocky shore by calm water, Little Bay Islands, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-2" class="fig-label">Fig. 2</a>. Simms, Adam. “Still from Mug Up.” 2018.</figcaption>
@@ -85,7 +85,7 @@ The commercial fishing industry benefited the Beothuk by providing them ready ac
 <figure id="fig-3" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-3.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-3.jpg" alt="Fig. 3. Goss, William. “Painted Portrait of Woman Believed to be Shanawdithit.” The Beothic at Ferryland, 1841." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-3.jpg" alt="Painted portrait of a young woman with dark hair wearing a red fur-collared wrap" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-3" class="fig-label">Fig. 3</a>. Goss, William. “Painted Portrait of Woman Believed to be Shanawdithit.” The Beothic at Ferryland, 1841.</figcaption>
@@ -96,7 +96,7 @@ The first English settlement occurred in 1610 after years of England and France 
 <figure id="fig-5" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-5.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-5.jpg" alt="Fig. 5. Unknown. “Mr. Joseph Smallwood signing the agreement which admitted Newfoundland into Confederation.” Library and Archives Canada, 3194648, National …" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-5.jpg" alt="A man signing documents at a desk beside a radio microphone, onlookers behind" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-5" class="fig-label">Fig. 5</a>. Unknown. “Mr. Joseph Smallwood signing the agreement which admitted Newfoundland into Confederation.” Library and Archives Canada, 3194648, National Film Board of Canada, 1948.</figcaption>
@@ -111,7 +111,7 @@ The first post-Confederation government-sponsored resettlement began in 1954 wit
 <figure id="fig-6" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-6.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-6.jpg" alt="Fig. 6. Brooks, B. “Robert Wells, Dept. of Attorney General, discussing resettlement with Diver residents.” Library and Archives Canada, 3596332, National Fi…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-6.jpg" alt="A man in a suit talking with residents gathered on a house doorstep, Dover, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-6" class="fig-label">Fig. 6</a>. Brooks, B. “Robert Wells, Dept. of Attorney General, discussing resettlement with Diver residents.” Library and Archives Canada, 3596332, National Film Board fonds, 1961.</figcaption>
@@ -136,7 +136,7 @@ Several broad themes arise across the images I selected from the archive: The Na
 <figure id="fig-7" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-7.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-7.jpg" alt="Fig. 7. Wulff, Lee. “Mountains over Western Brook Pond” The Rooms Archives, VA 15d-19.3, Newfoundland Tourist Development Board Photograph Collection, ca. 1940." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-7.jpg" alt="Steep cliffs rising on both sides of a long lake, Western Brook Pond, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-7" class="fig-label">Fig. 7</a>. Wulff, Lee. “Mountains over Western Brook Pond” The Rooms Archives, VA 15d-19.3, Newfoundland Tourist Development Board Photograph Collection, ca. 1940.</figcaption>
@@ -148,7 +148,7 @@ Many of the landscapes show bodies of water, bays, falls, lakes, and rivers, jux
 <figure id="fig-8" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-8.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-8.jpg" alt="Fig. 8. Unknown. “Snow scene.” The Rooms Archive, A 11–82, Holloway Family Collection, before 1946." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-8.jpg" alt="Young spruce trees heavy with fresh snow" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-8" class="fig-label">Fig. 8</a>. Unknown. “Snow scene.” The Rooms Archive, A 11–82, Holloway Family Collection, before 1946.</figcaption>
@@ -157,7 +157,7 @@ Many of the landscapes show bodies of water, bays, falls, lakes, and rivers, jux
 <figure id="fig-9" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-9.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-9.jpg" alt="Fig. 9. Brooks, Stanley Truman. “Out to sea from Fouches Harbour.” The Rooms Archive, VA 15b-62.12, Newfoundland Tourist Development Board Photograph Collect…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-9.jpg" alt="Photograph looking out to open water between two dark headlands, Fouches Harbour, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-9" class="fig-label">Fig. 9</a>. Brooks, Stanley Truman. “Out to sea from Fouches Harbour.” The Rooms Archive, VA 15b-62.12, Newfoundland Tourist Development Board Photograph Collection, 1935.</figcaption>
@@ -172,7 +172,7 @@ A group of icescapes is particularly spectacular. Some show people interacting w
 <figure id="fig-10" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-10.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-10.jpg" alt="Fig. 10. Holloway, Robert Edwards. “Leading Tickles.” The Rooms Archive, A 4–81, Holloway Family Collection, ca. 1896–7." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-10.jpg" alt="Two small figures standing atop a large rocky outcrop by the sea, Leading Tickles, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-10" class="fig-label">Fig. 10</a>. Holloway, Robert Edwards. “Leading Tickles.” The Rooms Archive, A 4–81, Holloway Family Collection, ca. 1896–7.</figcaption>
@@ -181,7 +181,7 @@ A group of icescapes is particularly spectacular. Some show people interacting w
 <figure id="fig-11" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-11.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-11.jpg" alt="Fig. 11. MacDonald, Thomas Edward. “Ice in Exploits Harbour.” The Rooms Archive, A 101–51, International Grenfell Association Collection, 1935." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-11.jpg" alt="A man in an overcoat watching a harbour packed with broken ice, Exploits Harbour, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-11" class="fig-label">Fig. 11</a>. MacDonald, Thomas Edward. “Ice in Exploits Harbour.” The Rooms Archive, A 101–51, International Grenfell Association Collection, 1935.</figcaption>
@@ -190,7 +190,7 @@ A group of icescapes is particularly spectacular. Some show people interacting w
 <figure id="fig-12" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-12.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-12.jpg" alt="Fig. 12. Unknown. “Iceberg.” The Rooms Archive, A 57–90, International Grenfell Association Collection, 1932." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-12.jpg" alt="A large arched iceberg on choppy dark water" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-12" class="fig-label">Fig. 12</a>. Unknown. “Iceberg.” The Rooms Archive, A 57–90, International Grenfell Association Collection, 1932.</figcaption>
@@ -203,7 +203,7 @@ A smaller group of photographs tagged as “flora” (<a href="#fig-13" class="f
 <figure id="fig-13" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-13.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-13.jpg" alt="Fig. 13. Watson, Edith S. “Summer Snow (Field of Daisies.)” The Rooms Archive, LAC e010791382, Library and Archives Canada Collection, 1913." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-13.jpg" alt="A dense field of daisies before misty forested hills" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-13" class="fig-label">Fig. 13</a>. Watson, Edith S. “Summer Snow (Field of Daisies.)” The Rooms Archive, LAC e010791382, Library and Archives Canada Collection, 1913.</figcaption>
@@ -212,7 +212,7 @@ A smaller group of photographs tagged as “flora” (<a href="#fig-13" class="f
 <figure id="fig-14" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-14.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-14.jpg" alt="Fig. 14. Unknown. “Bakeapples.” The Rooms Archive, IGA 12–81, International Grenfell Association Photograph Collection, before 1949." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-14.jpg" alt="Lantern slide of a bakeapple plant with two ripe berries above broad leaves" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-14" class="fig-label">Fig. 14</a>. Unknown. “Bakeapples.” The Rooms Archive, IGA 12–81, International Grenfell Association Photograph Collection, before 1949.</figcaption>
@@ -227,7 +227,7 @@ Most of the photographs I selected of animals depict horses being used for trans
 <figure id="fig-15" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-15.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-15.jpg" alt="Fig. 15. White, Robert. “Two Parties of Men in Horse-drawn Carriages, Trinity Vicinity” The Rooms Archive, VA 24–34, Robert White Photograph Collection, ca 1…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-15.jpg" alt="Men in two horse-drawn carriages on a forest road, near Trinity, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-15" class="fig-label">Fig. 15</a>. White, Robert. “Two Parties of Men in Horse-drawn Carriages, Trinity Vicinity” The Rooms Archive, VA 24–34, Robert White Photograph Collection, ca 1900.</figcaption>
@@ -236,7 +236,7 @@ Most of the photographs I selected of animals depict horses being used for trans
 <figure id="fig-16" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-16.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-16.jpg" alt="Fig. 16. Unknown. “Farmer with Horse-drawn Sickle Mower.” The Rooms Archive, VA 56–5.10, Newfoundland Rural Reconstruction Photographs, 1939–40." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-16.jpg" alt="A farmer riding a horse-drawn sickle mower through tall grass by spruce woods" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-16" class="fig-label">Fig. 16</a>. Unknown. “Farmer with Horse-drawn Sickle Mower.” The Rooms Archive, VA 56–5.10, Newfoundland Rural Reconstruction Photographs, 1939–40.</figcaption>
@@ -245,7 +245,7 @@ Most of the photographs I selected of animals depict horses being used for trans
 <figure id="fig-17" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-17.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-17.jpg" alt="Fig. 17. Brooks, Betty Watt. “The Brooks Children with Friends on Horse Next to Morry’s Stage.” The Rooms Archive, VA 6–26, Newfoundland Tourist Development …" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-17.jpg" alt="Four smiling children riding one dark horse beside a weathered clapboard building" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-17" class="fig-label">Fig. 17</a>. Brooks, Betty Watt. “The Brooks Children with Friends on Horse Next to Morry’s Stage.” The Rooms Archive, VA 6–26, Newfoundland Tourist Development Board Photograph Collection, ca.1937–8.</figcaption>
@@ -254,7 +254,7 @@ Most of the photographs I selected of animals depict horses being used for trans
 <figure id="fig-18" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-18.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-18.jpg" alt="Fig. 18. Unknown. “Flowers Cove.” The Rooms Archive, IGA 24–270, International Grenfell Association Photograph Collection, 1948." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-18.jpg" alt="Two women holding cats in a flower garden beside a clapboard house, Flowers Cove, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-18" class="fig-label">Fig. 18</a>. Unknown. “Flowers Cove.” The Rooms Archive, IGA 24–270, International Grenfell Association Photograph Collection, 1948.</figcaption>
@@ -269,7 +269,7 @@ Notably, the Newfoundland pony, a heritage breed (<a href="#fig-19" class="fig-r
 <figure id="fig-19" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-19.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-19.jpg" alt="Fig. 19. Hayden, Edwin Parker. “Pony and Sledge Outside the Orphanage.” The Rooms Archive, VA 116–42.5, International Grenfell Association Photograph Collect…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-19.jpg" alt="A shaggy pony hitched to a wooden sledge on a plank platform" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-19" class="fig-label">Fig. 19</a>. Hayden, Edwin Parker. “Pony and Sledge Outside the Orphanage.” The Rooms Archive, VA 116–42.5, International Grenfell Association Photograph Collection, 1920.</figcaption>
@@ -278,7 +278,7 @@ Notably, the Newfoundland pony, a heritage breed (<a href="#fig-19" class="fig-r
 <figure id="fig-20" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-20.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-20.jpg" alt="Fig. 20. Unknown. “Pte. Hazen Fraser with Sable Chief, Regimental Mascot.” The Rooms Archive, A 19–26, The Great War Photograph Collection, cs. 1917–8." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-20.jpg" alt="A uniformed soldier holding a large black Newfoundland dog upright" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-20" class="fig-label">Fig. 20</a>. Unknown. “Pte. Hazen Fraser with Sable Chief, Regimental Mascot.” The Rooms Archive, A 19–26, The Great War Photograph Collection, cs. 1917–8.</figcaption>
@@ -291,7 +291,7 @@ The wildlife photographs include animals that could be considered the iconic spe
 <figure id="fig-21" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-21.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-21.jpg" alt="Fig. 21. Tyrrell, J.B. “Wild Caribou Herds at Chesterfield Inlet.” The Rooms Archive, VA 118–116.1, International Grenfell Association Photograph Collection,…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-21.jpg" alt="A large herd of antlered caribou moving across flat open tundra, Chesterfield Inlet, Nunavut" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-21" class="fig-label">Fig. 21</a>. Tyrrell, J.B. “Wild Caribou Herds at Chesterfield Inlet.” The Rooms Archive, VA 118–116.1, International Grenfell Association Photograph Collection, ca. 1910.</figcaption>
@@ -300,7 +300,7 @@ The wildlife photographs include animals that could be considered the iconic spe
 <figure id="fig-22" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-22.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-22.jpg" alt="Fig. 22. Shelton, Alfred Cooper. “Beaver House, Frazier’s Angle, Gander Lake.” The Rooms Archive, VA 9–55, Newfoundland Tourist Development Board Photograph …" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-22.jpg" alt="A man at the water's edge beside a large beaver lodge of sticks, Frazier’s Angle, Gander Lake, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-22" class="fig-label">Fig. 22</a>. Shelton, Alfred Cooper. “Beaver House, Frazier’s Angle, Gander Lake.” The Rooms Archive, VA 9–55, Newfoundland Tourist Development Board Photograph Collection, 1935.</figcaption>
@@ -309,7 +309,7 @@ The wildlife photographs include animals that could be considered the iconic spe
 <figure id="fig-23" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-23.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-23.jpg" alt="Fig. 23. Unknown. “Polar Bear on an Arctic Plain.” The Rooms Archive, A 10–96, Holloway Studio Collection, 1946." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-23.jpg" alt="A polar bear in low tundra shrubs, with poles and hills behind" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-23" class="fig-label">Fig. 23</a>. Unknown. “Polar Bear on an Arctic Plain.” The Rooms Archive, A 10–96, Holloway Studio Collection, 1946.</figcaption>
@@ -324,7 +324,7 @@ A significant number of the photographs categorized under the theme of the natur
 <figure id="fig-24" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-24.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-24.jpg" alt="Fig. 24. Unknown. “Sawmill, Bonne Bay.” The Rooms Archive, A 7–22, Holloway Studio Collection, before 1946." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-24.jpg" alt="A sawmill with a smoking stack and log booms below wooded hills, Bonne Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-24" class="fig-label">Fig. 24</a>. Unknown. “Sawmill, Bonne Bay.” The Rooms Archive, A 7–22, Holloway Studio Collection, before 1946.</figcaption>
@@ -333,7 +333,7 @@ A significant number of the photographs categorized under the theme of the natur
 <figure id="fig-25" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-25.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-25.jpg" alt="Fig. 25. Sears, Fred Coleman. “Woman Working in Vegetable Garden.” The Rooms Archive, VA 92–53, International Grenfell Association Photograph Collection, 1932." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-25.jpg" alt="A woman bent over a fenced vegetable garden above a bay" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-25" class="fig-label">Fig. 25</a>. Sears, Fred Coleman. “Woman Working in Vegetable Garden.” The Rooms Archive, VA 92–53, International Grenfell Association Photograph Collection, 1932.</figcaption>
@@ -342,7 +342,7 @@ A significant number of the photographs categorized under the theme of the natur
 <figure id="fig-26" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-26.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-26.jpg" alt="Fig. 26. Lee, Wulff. “Farm Land at Ferryland.” The Rooms Archive, VA 15b-12.7, Newfoundland Tourist Development Board Photograph Collection, 1945." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-26.jpg" alt="Fenced farm fields sloping to a shoreline settlement and headland, Ferryland, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-26" class="fig-label">Fig. 26</a>. Lee, Wulff. “Farm Land at Ferryland.” The Rooms Archive, VA 15b-12.7, Newfoundland Tourist Development Board Photograph Collection, 1945.</figcaption>
@@ -351,7 +351,7 @@ A significant number of the photographs categorized under the theme of the natur
 <figure id="fig-27" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-27.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-27.jpg" alt="Fig. 27. Unknown. “Farmers Gathering Hay at Harricott, St. Mary’s Bay.” The Rooms Archive, VA 56–5.6, Newfoundland Rural Reconstruction Photographs, 1939–40." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-27.jpg" alt="Farmers pitching hay onto a tall horse-drawn cart in a mown field, Harricott, St. Mary’s Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-27" class="fig-label">Fig. 27</a>. Unknown. “Farmers Gathering Hay at Harricott, St. Mary’s Bay.” The Rooms Archive, VA 56–5.6, Newfoundland Rural Reconstruction Photographs, 1939–40.</figcaption>
@@ -360,7 +360,7 @@ A significant number of the photographs categorized under the theme of the natur
 <figure id="fig-28" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-28.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-28.jpg" alt="Fig. 28. Unknown. “The Victims: Caribou” The Rooms Archive, VA 118–49.6, International Grenfell Association Photograph Collection, 1908." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-28.jpg" alt="A man with a rifle standing over dead caribou on snow" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-28" class="fig-label">Fig. 28</a>. Unknown. “The Victims: Caribou” The Rooms Archive, VA 118–49.6, International Grenfell Association Photograph Collection, 1908.</figcaption>
@@ -369,7 +369,7 @@ A significant number of the photographs categorized under the theme of the natur
 <figure id="fig-29" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-29.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-29.jpg" alt="Fig. 29. Unknown. “Fishermen Going Out to Work” The Rooms Archive, IGA 1–468, International Grenfell Association Photograph Collection, before 1949." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-29.jpg" alt="Men watching rowboats head out from a slipway into a rocky cove" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-29" class="fig-label">Fig. 29</a>. Unknown. “Fishermen Going Out to Work” The Rooms Archive, IGA 1–468, International Grenfell Association Photograph Collection, before 1949.</figcaption>
@@ -382,7 +382,7 @@ Indeed, the lifestyle of the people who settled in these communities depended en
 <figure id="fig-30" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-30.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-30.jpg" alt="Fig. 30. Watson, Edith S. “Washing Fish, Ferryland” The Rooms Archive, LAC e010791426, Newfoundland Tourist Development Board Photograph Collection, ca. 1913." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-30.jpg" alt="Men washing fish in shallow water beside long wooden flakes, Ferryland, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-30" class="fig-label">Fig. 30</a>. Watson, Edith S. “Washing Fish, Ferryland” The Rooms Archive, LAC e010791426, Newfoundland Tourist Development Board Photograph Collection, ca. 1913.</figcaption>
@@ -391,7 +391,7 @@ Indeed, the lifestyle of the people who settled in these communities depended en
 <figure id="fig-31" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-31.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-31.jpg" alt="Fig. 31. Watson, Edith S. “Spreading fish, Ferryland” The Rooms Archive, LAC e010791425, Library and Archives Canada collection of Photographs, 1913." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-31.jpg" alt="Women and men spreading split fish to dry on wooden flakes, Ferryland, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-31" class="fig-label">Fig. 31</a>. Watson, Edith S. “Spreading fish, Ferryland” The Rooms Archive, LAC e010791425, Library and Archives Canada collection of Photographs, 1913.</figcaption>
@@ -400,7 +400,7 @@ Indeed, the lifestyle of the people who settled in these communities depended en
 <figure id="fig-32" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-32.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-32.jpg" alt="Fig. 32. Brooks, Betty Watt. “Men Culling Dried Fish.” The Rooms Archive, VA 6–78, Newfoundland Tourist Development Board Photograph Collection, ca. 1938." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-32.jpg" alt="Three men in caps culling dried fish beside a cart and clapboard wall" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-32" class="fig-label">Fig. 32</a>. Brooks, Betty Watt. “Men Culling Dried Fish.” The Rooms Archive, VA 6–78, Newfoundland Tourist Development Board Photograph Collection, ca. 1938.</figcaption>
@@ -409,7 +409,7 @@ Indeed, the lifestyle of the people who settled in these communities depended en
 <figure id="fig-33" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-33.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-33.jpg" alt="Fig. 33. Anderson, Gustav. “Fishermen Mending Nets.” The Rooms Archive, VA 14–136, Newfoundland Tourist Development Board Photograph Collection, ca. 1939." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-33.jpg" alt="Two men mending fishing nets hung from tall poles beside sheds" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-33" class="fig-label">Fig. 33</a>. Anderson, Gustav. “Fishermen Mending Nets.” The Rooms Archive, VA 14–136, Newfoundland Tourist Development Board Photograph Collection, ca. 1939.</figcaption>
@@ -426,7 +426,7 @@ The photographs in this category provide overviews of the outport communities’
 <figure id="fig-34" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-34.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-34.jpg" alt="Fig. 34. Unknown. “Caplin Bay.” The Rooms Archive, A 17–138, Holloway Studio Collection, before 1922." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-34.jpg" alt="A dirt road and picket fences leading down to houses in a valley, Caplin Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-34" class="fig-label">Fig. 34</a>. Unknown. “Caplin Bay.” The Rooms Archive, A 17–138, Holloway Studio Collection, before 1922.</figcaption>
@@ -435,7 +435,7 @@ The photographs in this category provide overviews of the outport communities’
 <figure id="fig-35" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-35.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-35.jpg" alt="Fig. 35. Unknown. “Bay Bulls.” The Rooms Archive, A 64–31, Newfoundland Board of Arbitration Records, ca. 1943–5." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-35.jpg" alt="A harbour lined with stages and houses, a large church on the left, Bay Bulls, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-35" class="fig-label">Fig. 35</a>. Unknown. “Bay Bulls.” The Rooms Archive, A 64–31, Newfoundland Board of Arbitration Records, ca. 1943–5.</figcaption>
@@ -448,7 +448,7 @@ Some communities were nested in bays (<a href="#fig-36" class="fig-ref">fig. 36�
 <figure id="fig-36" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-36.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-36.jpg" alt="Fig. 36. Lund, Chris. “The bay of St. Anthony.” Library and Archive Canada, 4948490, Grenfell Medical Mission, 1951." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-36.jpg" alt="A wide bay and cliffed headland seen across a spruce forest, St. Anthony, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-36" class="fig-label">Fig. 36</a>. Lund, Chris. “The bay of St. Anthony.” Library and Archive Canada, 4948490, Grenfell Medical Mission, 1951.</figcaption>
@@ -457,7 +457,7 @@ Some communities were nested in bays (<a href="#fig-36" class="fig-ref">fig. 36�
 <figure id="fig-37" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-37.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-37.jpg" alt="Fig. 37. Unknown. “Little Bay of Islands.” The Rooms Archive, A 4–66, Holloway Studio Collection, ca. 1896–7." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-37.jpg" alt="A sheltered harbour with wooded islands, wharves, houses and a white church, Little Bay of Islands, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-37" class="fig-label">Fig. 37</a>. Unknown. “Little Bay of Islands.” The Rooms Archive, A 4–66, Holloway Studio Collection, ca. 1896–7.</figcaption>
@@ -466,7 +466,7 @@ Some communities were nested in bays (<a href="#fig-36" class="fig-ref">fig. 36�
 <figure id="fig-38" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-38.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-38.jpg" alt="Fig. 38. Unknown. “Ferryland.” The Rooms Archive, VA 20–17.2, Photographs Furnished to the Newfoundland Royal Commission, before 1933." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-38.jpg" alt="A settlement on a narrow neck of land leading to a grassy headland, Ferryland, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-38" class="fig-label">Fig. 38</a>. Unknown. “Ferryland.” The Rooms Archive, VA 20–17.2, Photographs Furnished to the Newfoundland Royal Commission, before 1933.</figcaption>
@@ -479,7 +479,7 @@ The configurations of the communities varied from one to the next, dependent pri
 <figure id="fig-39" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-39.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-39.jpg" alt="Fig. 39. Shelton, A.C. “Logy Bay.” The Rooms Archive, VA 8–4, Alfred Cooper Shelton Collection, 1935." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-39.jpg" alt="Fishing stages perched on cliffs above a narrow rocky cove with small boats, Logy Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-39" class="fig-label">Fig. 39</a>. Shelton, A.C. “Logy Bay.” The Rooms Archive, VA 8–4, Alfred Cooper Shelton Collection, 1935.</figcaption>
@@ -488,7 +488,7 @@ The configurations of the communities varied from one to the next, dependent pri
 <figure id="fig-40" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-40.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-40.jpg" alt="Fig. 40. Unknown. “Flowers Cove.” The Rooms Archive, IGA 18–249, International Grenfell Association Photograph Collection, before 1949." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-40.jpg" alt="Panoramic photograph of scattered houses on flat grassy land along a low coastline, Flowers Cove, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-40" class="fig-label">Fig. 40</a>. Unknown. “Flowers Cove.” The Rooms Archive, IGA 18–249, International Grenfell Association Photograph Collection, before 1949.</figcaption>
@@ -497,7 +497,7 @@ The configurations of the communities varied from one to the next, dependent pri
 <figure id="fig-41" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-41.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-41.jpg" alt="Fig. 41. Shelton, A.C. “St. Vincent’s.” The Rooms Archive, A 10–23, Holloway Studio Collection, before 1946." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-41.jpg" alt="Small boats pulled up on a pebble beach below a hillside of houses, St. Vincent’s, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-41" class="fig-label">Fig. 41</a>. Shelton, A.C. “St. Vincent’s.” The Rooms Archive, A 10–23, Holloway Studio Collection, before 1946.</figcaption>
@@ -506,7 +506,7 @@ The configurations of the communities varied from one to the next, dependent pri
 <figure id="fig-42" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-42.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-42.jpg" alt="Fig. 42. Shelton, A.C. “St. Vincent’s.” The Rooms Archive, A 17–60, Holloway Studio Collection, before 1946." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-42.jpg" alt="Houses and picket fences on a slope above a wide bay, St. Vincent’s, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-42" class="fig-label">Fig. 42</a>. Shelton, A.C. “St. Vincent’s.” The Rooms Archive, A 17–60, Holloway Studio Collection, before 1946.</figcaption>
@@ -519,7 +519,7 @@ The iconic Newfoundland shorelines are full of fishing-related structures built 
 <figure id="fig-43" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-43.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-43.jpg" alt="Fig. 43. Unknown. “Petty Harbour” The Rooms Archive, A 7–62, Holloway Studio Collection, before 1946." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-43.jpg" alt="A narrow harbour lined with fish flakes and stages, snow on the hills, Petty Harbour, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-43" class="fig-label">Fig. 43</a>. Unknown. “Petty Harbour” The Rooms Archive, A 7–62, Holloway Studio Collection, before 1946.</figcaption>
@@ -528,7 +528,7 @@ The iconic Newfoundland shorelines are full of fishing-related structures built 
 <figure id="fig-44" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-44.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-44.jpg" alt="Fig. 44. Holloway, Robert Palfrey. “Harbour Breton.” The Rooms Archive, F 66–15, Holloway Studio Collection, before 1917." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-44.jpg" alt="Houses and stages on stilts along a harbour beneath a steep hill, Harbour Breton, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-44" class="fig-label">Fig. 44</a>. Holloway, Robert Palfrey. “Harbour Breton.” The Rooms Archive, F 66–15, Holloway Studio Collection, before 1917.</figcaption>
@@ -541,7 +541,7 @@ There are storage units for fishing gear and boats, structures to cut and clean 
 <figure id="fig-45" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-45.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-45.jpg" alt="Fig. 45. Brooks, Stanley Truman. “Houses and Fishing Premises” The Rooms Archive, VA 7–48, Newfoundland Tourist Development Board Photograph Collection, ca. …" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-45.jpg" alt="Clapboard houses and fishing stages on stilts built into a rocky cove" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-45" class="fig-label">Fig. 45</a>. Brooks, Stanley Truman. “Houses and Fishing Premises” The Rooms Archive, VA 7–48, Newfoundland Tourist Development Board Photograph Collection, ca. 1934–8.</figcaption>
@@ -550,7 +550,7 @@ There are storage units for fishing gear and boats, structures to cut and clean 
 <figure id="fig-46" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-46.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-46.jpg" alt="Fig. 46. Brooks, Stanley Truman. “Houses and Fishing Premises” The Rooms Archive, VA 7–46, Newfoundland Tourist Development Board Photograph Collection, ca. …" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-46.jpg" alt="A house and stages on tall wooden stilts against a wooded cliff" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-46" class="fig-label">Fig. 46</a>. Brooks, Stanley Truman. “Houses and Fishing Premises” The Rooms Archive, VA 7–46, Newfoundland Tourist Development Board Photograph Collection, ca. 1934–8.</figcaption>
@@ -563,7 +563,7 @@ Aerial photographs taken by Lee Wulff during the mid-1950s (<a href="#fig-47" cl
 <figure id="fig-47" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-47.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-47.jpg" alt="Fig. 47. Wulff, Lee. “Flat Rock” The Rooms Archive, A 14–15.1, Government Records, 1955." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-47.jpg" alt="Aerial photograph of a settlement of scattered houses and fields along winding dirt roads, Flat Rock, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-47" class="fig-label">Fig. 47</a>. Wulff, Lee. “Flat Rock” The Rooms Archive, A 14–15.1, Government Records, 1955.</figcaption>
@@ -572,7 +572,7 @@ Aerial photographs taken by Lee Wulff during the mid-1950s (<a href="#fig-47" cl
 <figure id="fig-48" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-48.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-48.jpg" alt="Fig. 48. Wulff, Lee. “Badger” The Rooms Archive, A 13–13.2, Government Records, 1956." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-48.jpg" alt="Aerial photograph of a small town on a river winding through flat forested land, Badger, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-48" class="fig-label">Fig. 48</a>. Wulff, Lee. “Badger” The Rooms Archive, A 13–13.2, Government Records, 1956.</figcaption>
@@ -591,7 +591,7 @@ Both Anglican and Catholic churches appear in the archives. Some are imposing st
 <figure id="fig-49" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-49.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-49.jpg" alt="Fig. 49. Holloway, Elsie. “Bay Bulls” The Rooms Archive, A 10–2, Holloway Family Collection, ca. 1915." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-49.jpg" alt="A tall white Gothic church with steeple above houses and picket fences, Bay Bulls, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-49" class="fig-label">Fig. 49</a>. Holloway, Elsie. “Bay Bulls” The Rooms Archive, A 10–2, Holloway Family Collection, ca. 1915.</figcaption>
@@ -600,16 +600,16 @@ Both Anglican and Catholic churches appear in the archives. Some are imposing st
 <figure id="fig-50" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-50.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-50.jpg" alt="Fig. 50. Holloway, Elsie. “Bay Bulls.” The Rooms Archive, A 10–2, Holloway Family Collection, ca. 1915." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-50.jpg" alt="A small clapboard church with roof crosses on bare rock, Ireland’s Bight, White Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
-<figcaption><a href="#fig-50" class="fig-label">Fig. 50</a>. Holloway, Elsie. “Bay Bulls.” The Rooms Archive, A 10–2, Holloway Family Collection, ca. 1915.</figcaption>
+<figcaption><a href="#fig-50" class="fig-label">Fig. 50</a>. Sears, Fred Coleman. “The little chapel, Ireland Bight.” The Rooms Archive, VA 110–23.2, International Grenfell Association Photograph Collection, 1930.</figcaption>
 </figure>
 
 <figure id="fig-51" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-51.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-51.jpg" alt="Fig. 51. Unknown. “Open Air Service” The Rooms Archive, IGA 13–24, International Grenfell Association Photograph Collection, ca. 1910." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-51.jpg" alt="Lantern slide of a crowd gathered outdoors beside a clapboard house" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-51" class="fig-label">Fig. 51</a>. Unknown. “Open Air Service” The Rooms Archive, IGA 13–24, International Grenfell Association Photograph Collection, ca. 1910.</figcaption>
@@ -626,7 +626,7 @@ The businesses shown in photographs are those one would expect to find in any to
 <figure id="fig-52" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-52.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-52.jpg" alt="Fig. 52. Holloway, Elsie. “Fulford’s Hotel, Placentia.” The Rooms Archive, A 4–123, Holloway Family Collection, ca. 1920." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-52.jpg" alt="A long two-storey hotel with a veranda behind a picket fence, Placentia, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-52" class="fig-label">Fig. 52</a>. Holloway, Elsie. “Fulford’s Hotel, Placentia.” The Rooms Archive, A 4–123, Holloway Family Collection, ca. 1920.</figcaption>
@@ -635,7 +635,7 @@ The businesses shown in photographs are those one would expect to find in any to
 <figure id="fig-53" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-53.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-53.jpg" alt="Fig. 53. Unknown. “Lady Cove Lady Cove, Newfoundland.” Archive and Library Canada, 2265471, National Postal Museum, 1976." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-53.jpg" alt="A small clapboard post office with an open door and a bicycle, Lady Cove, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-53" class="fig-label">Fig. 53</a>. Unknown. “Lady Cove Lady Cove, Newfoundland.” Archive and Library Canada, 2265471, National Postal Museum, 1976.</figcaption>
@@ -644,7 +644,7 @@ The businesses shown in photographs are those one would expect to find in any to
 <figure id="fig-54" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-54.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-54.jpg" alt="Fig. 54. Unknown. “Flower’s Cove” The Rooms Archive, VA 118–55.3, International Grenfell Association Photograph Collection, 1908." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-54.jpg" alt="A man in winter clothing outside a shingled co-operative store in snow, Flowers Cove, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-54" class="fig-label">Fig. 54</a>. Unknown. “Flower’s Cove” The Rooms Archive, VA 118–55.3, International Grenfell Association Photograph Collection, 1908.</figcaption>
@@ -653,7 +653,7 @@ The businesses shown in photographs are those one would expect to find in any to
 <figure id="fig-55" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-55.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-55.jpg" alt="Fig. 55. Cochran, Candace. “Josephine Carroll’s Shop.” Outport: The Soul of Newfoundland, 2008." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-55.jpg" alt="A woman serving children in parkas at a small shop counter" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-55" class="fig-label">Fig. 55</a>. Cochran, Candace. “Josephine Carroll’s Shop.” Outport: The Soul of Newfoundland, 2008.</figcaption>
@@ -662,7 +662,7 @@ The businesses shown in photographs are those one would expect to find in any to
 <figure id="fig-56" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-56.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-56.jpg" alt="Fig. 56. Unknown. “Newfoundland Ranger Force Barracks, Whitbourne.” The Rooms Archive, VA 126–2.1, Newfoundland Ranger Force Association Collection, ca. 1936." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-56.jpg" alt="A two-storey barracks with a flag on a hill above a field, Whitbourne, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-56" class="fig-label">Fig. 56</a>. Unknown. “Newfoundland Ranger Force Barracks, Whitbourne.” The Rooms Archive, VA 126–2.1, Newfoundland Ranger Force Association Collection, ca. 1936.</figcaption>
@@ -671,7 +671,7 @@ The businesses shown in photographs are those one would expect to find in any to
 <figure id="fig-57" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-57.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-57.jpg" alt="Fig. 57. Unknown. “Newfoundland Ranger Force Detachment Building, Meadow’s Point.” The Rooms Archive, VA 126–25.1, Newfoundland Ranger Force Association Coll…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-57.jpg" alt="A small clapboard building with a Nfld. Rangers sign against dark trees, Meadow’s Point, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-57" class="fig-label">Fig. 57</a>. Unknown. “Newfoundland Ranger Force Detachment Building, Meadow’s Point.” The Rooms Archive, VA 126–25.1, Newfoundland Ranger Force Association Collection, ca. 1930.</figcaption>
@@ -680,7 +680,7 @@ The businesses shown in photographs are those one would expect to find in any to
 <figure id="fig-58" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-58.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-58.jpg" alt="Fig. 58. Tait, Robert Holland. “Ferryland Lighthouse.” The Rooms Archive, VA 15b-65.15, Newfoundland Tourist Development Board Photograph Collection, ca. 1945." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-58.jpg" alt="A lighthouse tower and keeper's house on a grassy, rocky headland, Ferryland, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-58" class="fig-label">Fig. 58</a>. Tait, Robert Holland. “Ferryland Lighthouse.” The Rooms Archive, VA 15b-65.15, Newfoundland Tourist Development Board Photograph Collection, ca. 1945.</figcaption>
@@ -696,7 +696,7 @@ This large category includes a range of photographic conventions: formal portrai
 <figure id="fig-59" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-59.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-59.jpg" alt="Fig. 59. Unknown. “Camilla G. Coaker, Bill and Elsie Manning, Laura Cook, and Ruth Taylor.” The Rooms Archive, VA 81–2.1, Charles C. Cousens Collection, ca. …" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-59.jpg" alt="A wedding party with a bride, bridesmaids, flower girl and uniformed groom" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-59" class="fig-label">Fig. 59</a>. Unknown. “Camilla G. Coaker, Bill and Elsie Manning, Laura Cook, and Ruth Taylor.” The Rooms Archive, VA 81–2.1, Charles C. Cousens Collection, ca. 1921.</figcaption>
@@ -710,7 +710,7 @@ These photographs reveal information about the customs, dress, gatherings, and o
 <figure id="fig-60" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-60.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-60.jpg" alt="Fig. 60. Cochran, Candace. “Funeral of Mrs. Hiscock.” Outport: The Soul of Newfoundland, 2008." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-60.jpg" alt="Children and a man standing behind a flower-covered casket in a church" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-60" class="fig-label">Fig. 60</a>. Cochran, Candace. “Funeral of Mrs. Hiscock.” Outport: The Soul of Newfoundland, 2008.</figcaption>
@@ -719,7 +719,7 @@ These photographs reveal information about the customs, dress, gatherings, and o
 <figure id="fig-61" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-61.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-61.jpg" alt="Fig. 61. Unknown. “Uncle Will Cook’s funeral, Southside.” The Rooms Archive, VA 83–84.3, Charles C. Cousens Collection, before 1949." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-61.jpg" alt="Men carrying a casket from a clapboard house as children watch, Southside, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-61" class="fig-label">Fig. 61</a>. Unknown. “Uncle Will Cook’s funeral, Southside.” The Rooms Archive, VA 83–84.3, Charles C. Cousens Collection, before 1949.</figcaption>
@@ -732,7 +732,7 @@ In some cases, it seems as if the whole town is attending the ceremony (<a href=
 <figure id="fig-62" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-62.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-62.jpg" alt="Fig. 62. Anderson, Gustav. “Baptism of woman, Carmanville Harbour.” The Rooms Archive, VA 14–223, Newfoundland Tourist Development Board Photograph Collectio…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-62.jpg" alt="A baptism: a man and a woman waist deep in calm water, her arm raised, Carmanville, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-62" class="fig-label">Fig. 62</a>. Anderson, Gustav. “Baptism of woman, Carmanville Harbour.” The Rooms Archive, VA 14–223, Newfoundland Tourist Development Board Photograph Collection, 1939.</figcaption>
@@ -741,7 +741,7 @@ In some cases, it seems as if the whole town is attending the ceremony (<a href=
 <figure id="fig-63" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-63.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-63.jpg" alt="Fig. 63. Anderson, Gustav. “Baptism of Woman, Carmanville Harbour, Witnessed by Congregation.” The Rooms Archive, VA 14–226, Newfoundland Tourist Development…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-63.jpg" alt="A baptism in shallow water, a crowd watching from a long wharf, Carmanville, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-63" class="fig-label">Fig. 63</a>. Anderson, Gustav. “Baptism of Woman, Carmanville Harbour, Witnessed by Congregation.” The Rooms Archive, VA 14–226, Newfoundland Tourist Development Board Photograph Collection, 1939.</figcaption>
@@ -756,7 +756,7 @@ Images of home life include indoor and outdoor chores done by women, men, and ch
 <figure id="fig-64" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-64.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-64.jpg" alt="Fig. 64. Storr, Eleanor. “John Campbell.” The Rooms Archive, MG 167.24, Eleanor Storr Collection, 1925." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-64.jpg" alt="A bearded man in a cap leaning on an axe by split wood" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-64" class="fig-label">Fig. 64</a>. Storr, Eleanor. “John Campbell.” The Rooms Archive, MG 167.24, Eleanor Storr Collection, 1925.</figcaption>
@@ -765,7 +765,7 @@ Images of home life include indoor and outdoor chores done by women, men, and ch
 <figure id="fig-65" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-65.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-65.jpg" alt="Fig. 65. Sears, Fred Coleman. “Dickie Paddon Mowing the Lawn.” The Rooms Archive, VA 110–20.1, International Grenfell Association Photograph Collection, 1930." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-65.jpg" alt="A boy pushing a reel mower across a fenced lawn" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-65" class="fig-label">Fig. 65</a>. Sears, Fred Coleman. “Dickie Paddon Mowing the Lawn.” The Rooms Archive, VA 110–20.1, International Grenfell Association Photograph Collection, 1930.</figcaption>
@@ -774,7 +774,7 @@ Images of home life include indoor and outdoor chores done by women, men, and ch
 <figure id="fig-66" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-66.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-66.jpg" alt="Fig. 66. Unknown. “Repairing the Snow Shoes.” The Rooms Archive, C 3–87, Holloway Studio Collection, before 1946." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-66.jpg" alt="Two older men repairing wooden snowshoe frames and webbing" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-66" class="fig-label">Fig. 66</a>. Unknown. “Repairing the Snow Shoes.” The Rooms Archive, C 3–87, Holloway Studio Collection, before 1946.</figcaption>
@@ -787,7 +787,7 @@ As expected in this period, chores appear to be divided along gender lines, thou
 <figure id="fig-67" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-67.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-67.jpg" alt="Fig. 67. Edwards, H.T. “Woman cooking.” The Rooms Archive, IGA 15–69, International Grenfell Association Photograph Collection, before 1935." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-67.jpg" alt="A woman in an apron cooking at a cast iron wood stove" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-67" class="fig-label">Fig. 67</a>. Edwards, H.T. “Woman cooking.” The Rooms Archive, IGA 15–69, International Grenfell Association Photograph Collection, before 1935.</figcaption>
@@ -796,7 +796,7 @@ As expected in this period, chores appear to be divided along gender lines, thou
 <figure id="fig-68" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-68.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-68.jpg" alt="Fig. 68. Unknown. “Laundry Work.” The Rooms Archive, IGA 18–49, International Grenfell Association Photograph Collection, 1915." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-68.jpg" alt="Two women beside long lines of laundry drying over grass" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-68" class="fig-label">Fig. 68</a>. Unknown. “Laundry Work.” The Rooms Archive, IGA 18–49, International Grenfell Association Photograph Collection, 1915.</figcaption>
@@ -809,7 +809,7 @@ Several of the interior photographs (<a href="#fig-69" class="fig-ref">fig. 69�
 <figure id="fig-69" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-69.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-69.jpg" alt="Fig. 69. Cochran, Candace. “Marion Fitzpatrick and Milicent McGrath.” Outport: The Soul of Newfoundland, 2008." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-69.jpg" alt="One woman reclining in a rocking chair while another cooks" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-69" class="fig-label">Fig. 69</a>. Cochran, Candace. “Marion Fitzpatrick and Milicent McGrath.” Outport: The Soul of Newfoundland, 2008.</figcaption>
@@ -818,7 +818,7 @@ Several of the interior photographs (<a href="#fig-69" class="fig-ref">fig. 69�
 <figure id="fig-70" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-70.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-70.jpg" alt="Fig. 70. Cochran, Candace. “Pat Gardiner.” Outport: The Soul of Newfoundland, 2008." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-70.jpg" alt="An elderly man in overalls seated at a kitchen table by a window" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-70" class="fig-label">Fig. 70</a>. Cochran, Candace. “Pat Gardiner.” Outport: The Soul of Newfoundland, 2008.</figcaption>
@@ -833,7 +833,7 @@ The photographs of recreation show activities like camping (<a href="#fig-71" cl
 <figure id="fig-71" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-71.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-71.jpg" alt="Fig. 71. Holloway, Robert Edwards. “Tea Kettle Island, Dildo Run.” The Rooms Archive, A 33–65, Holloway Studio Collection, ca. 1896–7." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-71.jpg" alt="Canvas tents on a rocky shore beside an anchored sailboat, Tea Kettle Island, Dildo Run, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-71" class="fig-label">Fig. 71</a>. Holloway, Robert Edwards. “Tea Kettle Island, Dildo Run.” The Rooms Archive, A 33–65, Holloway Studio Collection, ca. 1896–7.</figcaption>
@@ -842,7 +842,7 @@ The photographs of recreation show activities like camping (<a href="#fig-71" cl
 <figure id="fig-72" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-72.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-72.jpg" alt="Fig. 72. Unknown. “Six Men in a Canoe and Gander River Boat.” The Rooms Archive, VA 15a-12.4, Newfoundland Tourist Development Board Collection, ca. 1930." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-72.jpg" alt="Six men with two long wooden canoes at a rocky, wooded riverbank" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-72" class="fig-label">Fig. 72</a>. Unknown. “Six Men in a Canoe and Gander River Boat.” The Rooms Archive, VA 15a-12.4, Newfoundland Tourist Development Board Collection, ca. 1930.</figcaption>
@@ -851,7 +851,7 @@ The photographs of recreation show activities like camping (<a href="#fig-71" cl
 <figure id="fig-73" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-73.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-73.jpg" alt="Fig. 73. Holloway, Robert Palfrey. “Pitch and toss.” The Rooms Archive, A 7–12, Holloway Studio Collection, 1913." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-73.jpg" alt="Boys tossing coins against a shingled house in a dirt lane" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-73" class="fig-label">Fig. 73</a>. Holloway, Robert Palfrey. “Pitch and toss.” The Rooms Archive, A 7–12, Holloway Studio Collection, 1913.</figcaption>
@@ -860,7 +860,7 @@ The photographs of recreation show activities like camping (<a href="#fig-71" cl
 <figure id="fig-74" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-74.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-74.jpg" alt="Fig. 74. Unknown. “Women Spinning Wool.” The Rooms Archive, VA 56–5.1, Newfoundland Rural Reconstruction Photographs, ca 1939–40." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-74.jpg" alt="Four women with spinning wheels in a workroom, looms behind them" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-74" class="fig-label">Fig. 74</a>. Unknown. “Women Spinning Wool.” The Rooms Archive, VA 56–5.1, Newfoundland Rural Reconstruction Photographs, ca 1939–40.</figcaption>
@@ -872,7 +872,7 @@ As noted above in the Landscape section, many of the recreation images show peop
 <figure id="fig-75" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-75.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-75.jpg" alt="Fig. 75. Unknown. “Five Boys Sailing Model Boats, St. Anthony.” The Rooms Archive, IGA 25–237, International Grenfell Association Photograph Collection, ca. …" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-75.jpg" alt="Five boys wading in shallow water with model sailboats, low hills behind, St. Anthony, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-75" class="fig-label">Fig. 75</a>. Unknown. “Five Boys Sailing Model Boats, St. Anthony.” The Rooms Archive, IGA 25–237, International Grenfell Association Photograph Collection, ca. 1915.</figcaption>
@@ -886,7 +886,7 @@ A number of formal photographs show entire families, including pets, at their ho
 <figure id="fig-76" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-76.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-76.jpg" alt="Fig. 76. Delatour, Beeckman J. “The Evans family at Ha Ha Bay.” The Rooms Archive, VA 129–89.1, International Grenfell Association Photograph Collection, 1915." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-76.jpg" alt="A family of seven and a pale dog before a clapboard house, Ha Ha Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-76" class="fig-label">Fig. 76</a>. Delatour, Beeckman J. “The Evans family at Ha Ha Bay.” The Rooms Archive, VA 129–89.1, International Grenfell Association Photograph Collection, 1915.</figcaption>
@@ -895,7 +895,7 @@ A number of formal photographs show entire families, including pets, at their ho
 <figure id="fig-77" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-77.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-77.jpg" alt="Fig. 77. Unknown. “A Trapper and His Family.” The Rooms Archive, Item A 58–41, International Grenfell Association Collection, ca. 1913." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-77.jpg" alt="A family on the plank porch of a log house with sled dogs" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-77" class="fig-label">Fig. 77</a>. Unknown. “A Trapper and His Family.” The Rooms Archive, Item A 58–41, International Grenfell Association Collection, ca. 1913.</figcaption>
@@ -914,7 +914,7 @@ Traditional Newfoundland homes are made of wood, which was readily available in 
 <figure id="fig-78" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-78.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-78.jpg" alt="Fig. 78. Sears, Fred Coleman. “Woman and Two Young Boys in Front of Clapboard House.” The Rooms Archive, A 58–109, International Grenfell Association Photogr…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-78.jpg" alt="A woman in an apron and two boys outside a weathered shingled house" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-78" class="fig-label">Fig. 78</a>. Sears, Fred Coleman. “Woman and Two Young Boys in Front of Clapboard House.” The Rooms Archive, A 58–109, International Grenfell Association Photograph Collection, 1930.</figcaption>
@@ -923,7 +923,7 @@ Traditional Newfoundland homes are made of wood, which was readily available in 
 <figure id="fig-79" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-79.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-79.jpg" alt="Fig. 79. Sears, Fred Coleman. “Gladys Chard and Her Home, Mother, Sisters and Dogs.” The Rooms Archive, Item VA 110–22.4, International Grenfell Photograph A…" loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-79.jpg" alt="A woman and girls with sled dogs outside a small clapboard house" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-79" class="fig-label">Fig. 79</a>. Sears, Fred Coleman. “Gladys Chard and Her Home, Mother, Sisters and Dogs.” The Rooms Archive, Item VA 110–22.4, International Grenfell Photograph Association Collection, ca. 1930.</figcaption>
@@ -932,7 +932,7 @@ Traditional Newfoundland homes are made of wood, which was readily available in 
 <figure id="fig-80" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-80.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-80.jpg" alt="Fig. 80. Unknown. “Property of Martin O’Driscoll, Bay Bulls.” The Rooms Archive, A 64–34, Department of Public Works, ca. 1943–5." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-80.jpg" alt="A weathered clapboard gable house, a church with a tall tower behind, Bay Bulls, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-80" class="fig-label">Fig. 80</a>. Unknown. “Property of Martin O’Driscoll, Bay Bulls.” The Rooms Archive, A 64–34, Department of Public Works, ca. 1943–5.</figcaption>
@@ -944,7 +944,7 @@ The predominant style of second-generation homes was the more refined “saltbox
 <figure id="fig-81" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-81.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-81.jpg" alt="Fig. 81. Wulff, Lee. “Property and Garden, Witless Bay.” The Rooms Archive, VA 15b-29.1, Newfoundland Tourist Development Board Photograph Collection, ca. 1940." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-81.jpg" alt="Grassy gardens and fences before scattered houses under a cloudy sky, Witless Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-81" class="fig-label">Fig. 81</a>. Wulff, Lee. “Property and Garden, Witless Bay.” The Rooms Archive, VA 15b-29.1, Newfoundland Tourist Development Board Photograph Collection, ca. 1940.</figcaption>
@@ -955,7 +955,7 @@ Houses increased in size as architectural styles evolved. The third-generation h
 <figure id="fig-82" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-82.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-82.jpg" alt="Fig. 82. Unknown. “Property of Edward Sampson, Argentia.” The Rooms Archive, A 63–128, Department of Public Works, 1941." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-82.jpg" alt="A two-storey flat roofed house behind a picket fence, Argentia, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-82" class="fig-label">Fig. 82</a>. Unknown. “Property of Edward Sampson, Argentia.” The Rooms Archive, A 63–128, Department of Public Works, 1941.</figcaption>
@@ -966,7 +966,7 @@ To provide the best fishing access, houses were often built on sloped land, whic
 <figure id="fig-83" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-83.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-83.jpg" alt="Fig. 83. Unknown. “Tilt, Logy Bay.” The Rooms Archive, C 2–37, Holloway Studio Collection, ca. 1900." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-83.jpg" alt="Rough wooden tilts and people on a path above the sea, Logy Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-83" class="fig-label">Fig. 83</a>. Unknown. “Tilt, Logy Bay.” The Rooms Archive, C 2–37, Holloway Studio Collection, ca. 1900.</figcaption>
@@ -979,7 +979,7 @@ Most of these traditional homes have been replaced by the post-Confederation bun
 <figure id="fig-84" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-84.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-84.jpg" alt="Fig. 84. Unknown. “Fence surrounding house built on rocks.” The Rooms Archive, VA 22–17, Dorthy Smith Collection, 1943." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-84.jpg" alt="A two-storey house perched on bare rock above a grassy field" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-84" class="fig-label">Fig. 84</a>. Unknown. “Fence surrounding house built on rocks.” The Rooms Archive, VA 22–17, Dorthy Smith Collection, 1943.</figcaption>
@@ -991,7 +991,7 @@ There are multiple generations of houses present in the photographic archive: fi
 <figure id="fig-85" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-85.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-85.jpg" alt="Fig. 85. Holloway, Robert Edwards. “Epworth, Burin.” The Rooms Archive, E 4–26, Holloway Studio Collection, 1903." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-85.jpg" alt="A gabled house behind a picket fence overlooking a harbour and hillside settlement, Epworth, Burin, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-85" class="fig-label">Fig. 85</a>. Holloway, Robert Edwards. “Epworth, Burin.” The Rooms Archive, E 4–26, Holloway Studio Collection, 1903.</figcaption>
@@ -1000,7 +1000,7 @@ There are multiple generations of houses present in the photographic archive: fi
 <figure id="fig-86" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-86.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-86.jpg" alt="Fig. 86. Unknown. “Property of John Cleary, Argentia.” The Rooms Archive, A 63–12, Department of Public Works, ca. 1941." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-86.jpg" alt="A small clapboard house half buried in deep winter snow, Argentia, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-86" class="fig-label">Fig. 86</a>. Unknown. “Property of John Cleary, Argentia.” The Rooms Archive, A 63–12, Department of Public Works, ca. 1941.</figcaption>
@@ -1013,7 +1013,7 @@ Windows are scattered throughout the structures but are typically made up of sma
 <figure id="fig-87" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-87.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-87.jpg" alt="Fig. 87. Unknown. “Property of Frank Cormier, Stephenville.” The Rooms Archive, A 65–56, Department of Public Works, ca. 1943-5." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-87.jpg" alt="A cow standing beside a two-storey white clapboard house, laundry drying nearby, Stephenville, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-87" class="fig-label">Fig. 87</a>. Unknown. “Property of Frank Cormier, Stephenville.” The Rooms Archive, A 65–56, Department of Public Works, ca. 1943-5.</figcaption>
@@ -1022,7 +1022,7 @@ Windows are scattered throughout the structures but are typically made up of sma
 <figure id="fig-88" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-88.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-88.jpg" alt="Fig. 88. Unknown. “Property of Martin Clooney.” The Rooms Archive, A 60–141, Department of Public Works, 1941." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-88.jpg" alt="A two-storey clapboard house in snow behind a picket fence" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-88" class="fig-label">Fig. 88</a>. Unknown. “Property of Martin Clooney.” The Rooms Archive, A 60–141, Department of Public Works, 1941.</figcaption>
@@ -1031,7 +1031,7 @@ Windows are scattered throughout the structures but are typically made up of sma
 <figure id="fig-89" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-89.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-89.jpg" alt="Fig. 89. Unknown. “House in White Rock, Trinity Bay” The Rooms Archive, VA 19–224, Arthur George Williams Collection, ca. 1900." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-89.jpg" alt="People on the front veranda of a two-storey clapboard house on a hillside, White Rock, Trinity Bay, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-89" class="fig-label">Fig. 89</a>. Unknown. “House in White Rock, Trinity Bay” The Rooms Archive, VA 19–224, Arthur George Williams Collection, ca. 1900.</figcaption>
@@ -1044,7 +1044,7 @@ Smaller dwellings have one chimney (<a href="#fig-90" class="fig-ref">fig. 90</a
 <figure id="fig-90" class="writing-figure">
 <picture>
   <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-90.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-90.jpg" alt="Fig. 90. Unknown. “Property of Thomas O’Reilly, Argentia.” The Rooms Archive, A63–102, Department of Public Works, ca. 1900." loading="lazy" decoding="async" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-90.jpg" alt="The rear of a two-storey house with a lean-to, Argentia, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-90" class="fig-label">Fig. 90</a>. Unknown. “Property of Thomas O’Reilly, Argentia.” The Rooms Archive, A63–102, Department of Public Works, ca. 1900.</figcaption>
@@ -1052,8 +1052,8 @@ Smaller dwellings have one chimney (<a href="#fig-90" class="fig-ref">fig. 90</a
 
 <figure id="fig-91" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-91.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-91.jpg" alt="Fig. 91. Unknown. “Property of Frank Cormier, Stephenville.” The Rooms Archive, A 65–56, Department of Public Works, ca. 1943–5." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-87.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-87.jpg" alt="A cow standing beside a two-storey white clapboard house, laundry drying nearby, Stephenville, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-91" class="fig-label">Fig. 91</a>. Unknown. “Property of Frank Cormier, Stephenville.” The Rooms Archive, A 65–56, Department of Public Works, ca. 1943–5.</figcaption>
@@ -1061,8 +1061,8 @@ Smaller dwellings have one chimney (<a href="#fig-90" class="fig-ref">fig. 90</a
 
 <figure id="fig-92" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-92.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-92.jpg" alt="Fig. 92. Sears, Fred Coleman. “Bringing in the logs for winter fuel.” The Rooms Archive, VA 110–11.2, International Grenfell Association Photograph Collectio…" loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-91.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-91.jpg" alt="Men hauling logs from shallow water with poles, tall stacks of wood behind" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-92" class="fig-label">Fig. 92</a>. Sears, Fred Coleman. “Bringing in the logs for winter fuel.” The Rooms Archive, VA 110–11.2, International Grenfell Association Photograph Collection, ca. 1930.</figcaption>
@@ -1070,8 +1070,8 @@ Smaller dwellings have one chimney (<a href="#fig-90" class="fig-ref">fig. 90</a
 
 <figure id="fig-93" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-93.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-93.jpg" alt="Fig. 93. Unknown. “Property of Martin O’Driscoll, Bay Bulls” The Rooms Archive, A 64–33, Department of Public Works, ca. 1943–5." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-92.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-92.jpg" alt="A gabled clapboard house with a ladder on its roof, Bay Bulls, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-93" class="fig-label">Fig. 93</a>. Unknown. “Property of Martin O’Driscoll, Bay Bulls” The Rooms Archive, A 64–33, Department of Public Works, ca. 1943–5.</figcaption>
@@ -1085,8 +1085,8 @@ Around a single house, the landscape formations necessitated the organic arrange
 <div class="writing-figures">
 <figure id="fig-94" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-94.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-94.jpg" alt="Fig. 94. Unknown. “Property of Thomas O’Reilly, Argentia.” The Rooms Archive, A 63–103, Department of Public Works, 1941." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-93.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-93.jpg" alt="A small wooden privy behind a fence, a bay beyond, Argentia, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-94" class="fig-label">Fig. 94</a>. Unknown. “Property of Thomas O’Reilly, Argentia.” The Rooms Archive, A 63–103, Department of Public Works, 1941.</figcaption>
@@ -1094,8 +1094,8 @@ Around a single house, the landscape formations necessitated the organic arrange
 
 <figure id="fig-95" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-95.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-95.jpg" alt="Fig. 95. Unknown. “Property of Robert Horwood.” The Rooms Archive, A 61–6, Department of Public Works, ca. 1943–4." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-94.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-94.jpg" alt="A small hip roofed shed half buried in snow" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-95" class="fig-label">Fig. 95</a>. Unknown. “Property of Robert Horwood.” The Rooms Archive, A 61–6, Department of Public Works, ca. 1943–4.</figcaption>
@@ -1103,8 +1103,8 @@ Around a single house, the landscape formations necessitated the organic arrange
 
 <figure id="fig-96" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-96.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-96.jpg" alt="Fig. 96. Unknown. “Property of Martin Clooney.” The Rooms Archive, A 60–144, Department of Public Works, ca. 1900." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-95.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-95.jpg" alt="A small dark clapboard shed with a plank door banked by winter snow" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-96" class="fig-label">Fig. 96</a>. Unknown. “Property of Martin Clooney.” The Rooms Archive, A 60–144, Department of Public Works, ca. 1900.</figcaption>
@@ -1112,8 +1112,8 @@ Around a single house, the landscape formations necessitated the organic arrange
 
 <figure id="fig-97" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-97.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-97.jpg" alt="Fig. 97. Unknown. “Property of Edward Sampson, Argentia.” The Rooms Archive, A 63–130, Department of Public Works, ca. 1900." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-96.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-96.jpg" alt="The rear of a flat roofed house with a ladder and woodpile, Argentia, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-97" class="fig-label">Fig. 97</a>. Unknown. “Property of Edward Sampson, Argentia.” The Rooms Archive, A 63–130, Department of Public Works, ca. 1900.</figcaption>
@@ -1125,8 +1125,8 @@ It’s also common to see multiple extensions to a single saltbox house over tim
 <div class="writing-figures">
 <figure id="fig-98" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-98.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-98.jpg" alt="Fig. 98. Unknown. “Property of Robert Horwood.” The Rooms Archive, A 61–10, Department of Public Works, ca. 1943–4." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-97.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-97.jpg" alt="A two-storey clapboard house behind picket fences, outbuildings on the hill" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-98" class="fig-label">Fig. 98</a>. Unknown. “Property of Robert Horwood.” The Rooms Archive, A 61–10, Department of Public Works, ca. 1943–4.</figcaption>
@@ -1134,8 +1134,8 @@ It’s also common to see multiple extensions to a single saltbox house over tim
 
 <figure id="fig-99" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-99.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-99.jpg" alt="Fig. 99. Sears, Fred Coleman. “Mr. Witmer and Mrs. Brown inspect the garden.” The Rooms Archive, VA 92–315, International Grenfell Association Photograph Col…" loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-98.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-98.jpg" alt="A man and woman inspecting a fenced vegetable garden above a bay" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-99" class="fig-label">Fig. 99</a>. Sears, Fred Coleman. “Mr. Witmer and Mrs. Brown inspect the garden.” The Rooms Archive, VA 92–315, International Grenfell Association Photograph Collection, 1932.</figcaption>
@@ -1150,8 +1150,8 @@ During the evening of November 18th, 1929, an earthquake with a magnitude of 7.2
 
 <figure id="fig-100" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-100.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-100.jpg" alt="Fig. 100. Mosdell, Harris Munden. “Tidal wave disaster.” The Rooms Archive, A 86–93, Max Grandy Collection, 1929." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-99.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-99.jpg" alt="Wrecked and floating houses in an icy, flooded cove" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-100" class="fig-label">Fig. 100</a>. Mosdell, Harris Munden. “Tidal wave disaster.” The Rooms Archive, A 86–93, Max Grandy Collection, 1929.</figcaption>
@@ -1161,8 +1161,8 @@ There are several photographs in the archive that depict the destruction of the 
 
 <figure id="fig-101" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-101.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-101.jpg" alt="Fig. 101. Rev. James A. Miller. “Tidal Wave Disaster NFLD” The Rooms Archive, A 2–141, Parsons Family Collection, 1929." loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-100.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-100.jpg" alt="A two-masted schooner beside a half-submerged house in a bay" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-101" class="fig-label">Fig. 101</a>. Rev. James A. Miller. “Tidal Wave Disaster NFLD” The Rooms Archive, A 2–141, Parsons Family Collection, 1929.</figcaption>
@@ -1173,8 +1173,8 @@ This photograph captivates me for several reasons. First, it challenges our conc
 <div class="writing-figures">
 <figure id="fig-102" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-102.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-102.jpg" alt="Fig. 102. Brooks, B. “A house being moved by floating it from Silver Fox Island, Bonavista Bay, to Dover, Newfoundland.” Library and Archive Canada, 4301898,…" loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-101.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-101.jpg" alt="Colour photograph of children and men on a shore watching a house towed across a misty bay, from Silver Fox Island, Bonavista Bay, to Dover, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-102" class="fig-label">Fig. 102</a>. Brooks, B. “A house being moved by floating it from Silver Fox Island, Bonavista Bay, to Dover, Newfoundland.” Library and Archive Canada, 4301898, 1961.</figcaption>
@@ -1182,8 +1182,8 @@ This photograph captivates me for several reasons. First, it challenges our conc
 
 <figure id="fig-103" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-103.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-103.jpg" alt="Fig. 103. Brooks, B. “A house being moved by floating it from Silver Fox Island, Bonavista Bay, to Dover, Newfoundland.” Library and Archive Canada, 4950058,…" loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-102.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-102.jpg" alt="A white house towed across a misty bay, seen from a fenced hillside, from Silver Fox Island, Bonavista Bay, to Dover, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-103" class="fig-label">Fig. 103</a>. Brooks, B. “A house being moved by floating it from Silver Fox Island, Bonavista Bay, to Dover, Newfoundland.” Library and Archive Canada, 4950058, 1961.</figcaption>
@@ -1191,14 +1191,19 @@ This photograph captivates me for several reasons. First, it challenges our conc
 
 <figure id="fig-104" class="writing-figure">
 <picture>
-  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-104.avif" type="image/avif" />
-  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-104.jpg" alt="Fig. 104. Brooks, B. “House being towed by a 40 hp motorboat during relocation from Fox Island to Flat Island, Dover, Newfoundland.” Library and Archive Cana…" loading="lazy" decoding="async" />
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-103.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-103.jpg" alt="Three men in a wooden boat towing a two-storey house through fog, from Fox Island to Flat Island, Dover, Newfoundland" loading="lazy" decoding="async" />
 </picture>
 
 <figcaption><a href="#fig-104" class="fig-label">Fig. 104</a>. Brooks, B. “House being towed by a 40 hp motorboat during relocation from Fox Island to Flat Island, Dover, Newfoundland.” Library and Archive Canada, 4953638, 1961.</figcaption>
 </figure>
 
 <figure id="fig-105" class="writing-figure">
+<picture>
+  <source srcset="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-104.avif" type="image/avif" />
+  <img src="https://media.adamsimms.xyz/writing/vernacular-outport-newfoundland/fig-104.jpg" alt="A two-storey house afloat on choppy water, small boat ahead, from Fox Island to Flat Island, Dover, Newfoundland" loading="lazy" decoding="async" />
+</picture>
+
 <figcaption><a href="#fig-105" class="fig-label">Fig. 105</a>. Brooks, B. “House being towed by a 40 hp motorboat during relocation from Fox Island to Flat Island, Dover, Newfoundland.” Library and Archive Canada, 4950057, 1961.</figcaption>
 </figure>
 </div>

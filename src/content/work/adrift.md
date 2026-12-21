@@ -10,6 +10,7 @@ description: |
   Adrift resettles the house a third time, into a virtual space linked by data to the Atlantic Ocean it answers to. You meet it through a screen: a house still crossing, never arrived. Neither a [resettled](/resettlement) resident nor their home can return to the life left behind.
 cover: "https://media.adamsimms.xyz/work/adrift/poster.avif"
 coverFallback: "https://media.adamsimms.xyz/work/adrift/poster.jpg"
+coverAlt: "Rendered yellow two-storey clapboard house floating alone on calm open ocean under a clear sky"
 galleryFile: adrift.json
 stillsAfterBody: true
 order: 10

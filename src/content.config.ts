@@ -15,6 +15,8 @@ const work = defineCollection({
 		statement: z.string().optional(),
 		cover: z.string().optional(),
 		coverFallback: z.string().optional(),
+		/** Alt text for the cover when it is not the first gallery image. */
+		coverAlt: z.string().optional(),
 		galleryFile: z.string(),
 		/**
 		 * When true with a video, hero shows video only; gallery stills render
