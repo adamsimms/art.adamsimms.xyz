@@ -2137,6 +2137,11 @@ body:has(.work-hover) {
 	max-width: 36rem;
 }
 
+/* Reference stills are source material, not the work: set them further apart. */
+.project-stills--reference {
+	margin-top: var(--space-3xl);
+}
+
 .project-stills__title {
 	margin: 0 0 var(--space-s);
 	font-size: var(--step--2);
@@ -2703,6 +2708,10 @@ body:has(.work-hover) {
 	.project-stills {
 		order: 4;
 		margin-top: var(--space-l);
+	}
+
+	.project-stills--reference {
+		margin-top: var(--space-2xl);
 	}
 
 	.project .gallery {
