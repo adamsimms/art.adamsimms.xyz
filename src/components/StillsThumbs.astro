@@ -4,6 +4,8 @@ interface StillImage {
 	fallback?: string;
 	alt?: string;
 	caption?: string;
+	/** Where the photograph was taken; appended to the lightbox caption. */
+	location?: string;
 }
 
 interface Props {
@@ -20,6 +22,11 @@ function stillAlt(image: StillImage, index: number) {
 	if (title && images.length > 1) return `${title}, still ${index + 1} of ${images.length}`;
 	if (title) return title;
 	return images.length > 1 ? `Still ${index + 1} of ${images.length}` : 'Still';
+}
+
+function stillCaption(image: StillImage) {
+	const parts = [image.caption?.trim(), image.location?.trim()].filter(Boolean);
+	return parts.length ? parts.join(' • ') : undefined;
 }
 ---
 
@@ -44,7 +51,7 @@ function stillAlt(image: StillImage, index: number) {
 								data-stills-zoom
 								data-index={String(index)}
 								data-full-src={fullSrc}
-								data-caption={image.caption?.trim() || undefined}
+								data-caption={stillCaption(image)}
 								aria-label={`View larger: ${alt}`}
 							>
 								<img

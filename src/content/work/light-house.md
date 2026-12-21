@@ -10,6 +10,7 @@ description: |
   The glowing outline is also an afterlife for our family’s [cabin](/cabin) on [Pinchard’s Island](/pinchards-island), sold when a majority of relatives chose to let it go. A light on shore guiding that lost cabin toward a safe landing, holding what could not be kept intact.
 cover: "https://media.adamsimms.xyz/work/light-house/01.avif"
 coverFallback: "https://media.adamsimms.xyz/work/light-house/01.jpg"
+coverAlt: "Glowing outline of a house frame on a dark shoreline at dusk, its light reflected in the water"
 galleryFile: light-house.json
 stillsAfterBody: true
 order: 11

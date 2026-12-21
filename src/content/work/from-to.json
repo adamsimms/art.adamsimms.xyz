@@ -3,37 +3,42 @@
     {
       "src": "https://media.adamsimms.xyz/work/from-to/01.avif",
       "fallback": "https://media.adamsimms.xyz/work/from-to/01.jpg",
-      "alt": "From:To",
+      "alt": "Woman in a black dress, hair blown across her face, against a black tiled wall, Montreal, Quebec",
       "caption": "",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357270721247-Z8G7P7XEHWAX8B9NQL6U/01.jpeg"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357270721247-Z8G7P7XEHWAX8B9NQL6U/01.jpeg",
+      "location": "Montreal, Quebec"
     },
     {
       "src": "https://media.adamsimms.xyz/work/from-to/02.avif",
       "fallback": "https://media.adamsimms.xyz/work/from-to/02.jpg",
-      "alt": "From:To",
+      "alt": "Woman in a black dress running behind a metal crowd barrier and young street tree, Montreal, Quebec",
       "caption": "",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357270694885-KHC38QQ8NOXF04OMR96M/02.jpeg"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357270694885-KHC38QQ8NOXF04OMR96M/02.jpeg",
+      "location": "Montreal, Quebec"
     },
     {
       "src": "https://media.adamsimms.xyz/work/from-to/03.avif",
       "fallback": "https://media.adamsimms.xyz/work/from-to/03.jpg",
-      "alt": "From:To",
+      "alt": "Legs of a woman in black heels striding along a sidewalk past an ivy-covered gate, Montreal, Quebec",
       "caption": "",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357270890629-KKMKT06RGWS07B82WQOY/03.jpeg"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357270890629-KKMKT06RGWS07B82WQOY/03.jpeg",
+      "location": "Montreal, Quebec"
     },
     {
       "src": "https://media.adamsimms.xyz/work/from-to/04.avif",
       "fallback": "https://media.adamsimms.xyz/work/from-to/04.jpg",
-      "alt": "From:To",
+      "alt": "Woman with long dark hair, seen from behind, gripping a chain-link fence, Montreal, Quebec",
       "caption": "",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357270841312-E65KJK1RENB6QTN9SSF2/04.jpeg"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357270841312-E65KJK1RENB6QTN9SSF2/04.jpeg",
+      "location": "Montreal, Quebec"
     },
     {
       "src": "https://media.adamsimms.xyz/work/from-to/05.avif",
       "fallback": "https://media.adamsimms.xyz/work/from-to/05.jpg",
-      "alt": "From:To",
+      "alt": "Woman in a black dress running past a red brick wall, hair flying, Montreal, Quebec",
       "caption": "",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357271003912-YJOTFUV7TYI8FXXZABDL/05.jpeg"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1357271003912-YJOTFUV7TYI8FXXZABDL/05.jpeg",
+      "location": "Montreal, Quebec"
     }
   ]
 }

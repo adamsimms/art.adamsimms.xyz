@@ -10,6 +10,8 @@ interface GalleryImage {
 	dimensions?: string;
 	notes?: string;
 	caption?: string;
+	/** Where the photograph was taken; shown after the caption. */
+	location?: string;
 }
 
 interface GalleryVideo {
@@ -57,6 +59,7 @@ function imageCaption(image: GalleryImage) {
 		trimField(image.dimensions),
 		trimField(image.notes),
 		trimField(image.caption),
+		trimField(image.location),
 	].filter(Boolean);
 	return parts.length ? parts.join(' • ') : null;
 }

@@ -34,11 +34,12 @@ const pageDescription = metaDescription(
 );
 const pageImage = socialImageUrl(entry.data.cover, entry.data.coverFallback);
 const coverAlt =
-	typeof images[0]?.alt === 'string' &&
+	entry.data.coverAlt?.trim() ||
+	(typeof images[0]?.alt === 'string' &&
 	images[0].alt.trim() &&
 	images[0].alt.trim().toLowerCase() !== entry.data.title.toLowerCase()
 		? images[0].alt.trim()
-		: `${entry.data.title} by Adam Simms`;
+		: `${entry.data.title} by Adam Simms`);
 
 const orderedWork = (await getCollection('work'))
 	.filter((item) => !isHiddenWorkSlug(item.data.slug))
@@ -81,6 +82,15 @@ const heroImages = stillsAfterBody ? [] : images;
 const documentation = Array.isArray(gallery.documentation) ? gallery.documentation : [];
 const bodyStills = stillsAfterBody ? images : documentation;
 
+/** Distinct places the work's photographs were taken, for schema.org contentLocation. */
+const workLocations = [
+	...new Set(
+		[...images, ...documentation]
+			.map((image: { location?: string }) => image.location?.trim())
+			.filter((place): place is string => Boolean(place)),
+	),
+];
+
 /** Assembled sibling mounts live in `dist/` after `build:full`: not available in `astro dev`. */
 const projectLink =
 	entry.data.slug === 'cloudberry'
@@ -109,6 +119,11 @@ const creativeWorkLd = {
 	creator: { '@type': 'Person', name: 'Adam Simms', url: SITE_URL },
 	...(year ? { dateCreated: year } : {}),
 	...(medium ? { material: medium } : {}),
+	...(workLocations.length
+		? {
+				contentLocation: workLocations.map((name) => ({ '@type': 'Place', name })),
+			}
+		: {}),
 };
 ---
 

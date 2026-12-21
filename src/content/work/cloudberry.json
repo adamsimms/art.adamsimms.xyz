@@ -3,117 +3,133 @@
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/01.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/01.jpg",
-      "alt": "Cloudberry",
+      "alt": "Snow-covered rocky barrens sloping to a partly frozen sea under a pale blue sky, Pinchard’s Island, Newfoundland",
       "caption": "",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936990827-ZDT7ZJ3F8GW5YWDA94F9/Simms_8.jpg"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936990827-ZDT7ZJ3F8GW5YWDA94F9/Simms_8.jpg",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/02.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/02.jpg",
-      "alt": "Cloudberry",
+      "alt": "Green and rust heath with pale rock outcrops by the sea under heavy grey clouds, Pinchard’s Island, Newfoundland",
       "caption": "",
       "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936987757-JT2O6G62T7X3G6UTD7HU/Simms_2.jpg",
-      "width": "half"
+      "width": "half",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/03.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/03.jpg",
-      "alt": "Cloudberry",
+      "alt": "Rain-spotted lens view of mossy coastal barrens and rock outcrops in bright mist, Pinchard’s Island, Newfoundland",
       "caption": "",
       "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936988716-ZLWUYO55LSRFUV6DS6K3/Simms_3.jpg",
-      "width": "half"
+      "width": "half",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/04.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/04.jpg",
-      "alt": "Cloudberry",
+      "alt": "Mossy coastal barrens with pale rock outcrops, blue sea and a towering white cloud, Pinchard’s Island, Newfoundland",
       "caption": "",
       "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936988793-DBFVVDMMOWSA0SJQRMNV/Simms_4.jpg",
-      "width": "full"
+      "width": "full",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/05.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/05.jpg",
-      "alt": "Cloudberry",
+      "alt": "Grassy coastal barrens with pale rock outcrops beside blue sea under a clear sky, Pinchard’s Island, Newfoundland",
       "caption": "",
       "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936989952-7ZVPTZB6DUP4O49S5I2J/Simms_5.jpg",
-      "width": "third"
+      "width": "third",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/06.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/06.jpg",
-      "alt": "Cloudberry",
+      "alt": "Low sun lighting golden heath and rock outcrops by the sea under streaked clouds, Pinchard’s Island, Newfoundland",
       "caption": "",
       "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936989863-PJZVMSKR22X25DCHN1YE/Simms_6.jpg",
-      "width": "third"
+      "width": "third",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/07.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/07.jpg",
-      "alt": "Cloudberry",
+      "alt": "Snow-covered coastal barrens and grey sea under layered winter clouds, Pinchard’s Island, Newfoundland",
       "caption": "",
       "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936990696-RT1XQLJS17CAMEGZVA7Z/Simms_7.jpg",
-      "width": "third"
+      "width": "third",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/08.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/08.jpg",
-      "alt": "Cloudberry",
+      "alt": "Snow-covered coastal ground beneath a dark squall cloud over the sea, Pinchard’s Island, Newfoundland",
       "caption": "",
       "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936991255-DXR5LPMCPA4W049DFMMB/Simms_10.jpg",
-      "width": "half"
+      "width": "half",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/09.avif",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/09.jpg",
-      "alt": "Cloudberry",
+      "alt": "Snow blowing across white coastal ground in a near whiteout, rocks in the foreground, Pinchard’s Island, Newfoundland",
       "caption": "",
       "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1528936991111-8BCZCUNASVAKR3J5DS07/Simms_9.jpg",
-      "width": "half"
+      "width": "half",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://media.adamsimms.xyz/work/cloudberry/contact-sheet.avif?v=5",
       "fallback": "https://media.adamsimms.xyz/work/cloudberry/contact-sheet.jpg?v=5",
-      "alt": "Contact sheet of 288 Cloudberry frames sampled across the archive",
-      "caption": ""
+      "alt": "Contact sheet of 288 frames sampled across the archive: green and brown landscapes above, snowy and black frames below, Pinchard’s Island, Newfoundland",
+      "caption": "",
+      "location": "Pinchard’s Island, Newfoundland"
     }
   ],
   "documentation": [
     {
       "src": "https://art.adamsimms.xyz/cloudberry/archive/images/info/solar-install.jpg",
       "fallback": "https://art.adamsimms.xyz/cloudberry/archive/images/info/solar-install.jpg",
-      "alt": "Solar power installation on Pinchard’s Island",
-      "caption": "130 W solar power system install"
+      "alt": "Solar power installation: open plywood cabinet of batteries, inverter and charge controllers against a red clapboard cabin, Pinchard’s Island, Newfoundland",
+      "caption": "130 W solar power system install",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://art.adamsimms.xyz/cloudberry/archive/images/info/cam-do.jpg",
       "fallback": "https://art.adamsimms.xyz/cloudberry/archive/images/info/cam-do.jpg",
-      "alt": "Cam Do weatherproof enclosure mounted on the cabin",
-      "caption": "Cam Do enclosure: fixed north-facing frame"
+      "alt": "Cam Do weatherproof camera enclosure on a bracket mounted to red clapboard siding, Pinchard’s Island, Newfoundland",
+      "caption": "Cam Do enclosure: fixed north-facing frame",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://art.adamsimms.xyz/cloudberry/archive/images/info/pi.jpg",
       "fallback": "https://art.adamsimms.xyz/cloudberry/archive/images/info/pi.jpg",
-      "alt": "Raspberry Pi assembly with cellular modem",
-      "caption": "Raspberry Pi field computer and LTE modem"
+      "alt": "Raspberry Pi in a clear case with a USB cellular modem, on a black hard case, Pinchard’s Island, Newfoundland",
+      "caption": "Raspberry Pi field computer and LTE modem",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://art.adamsimms.xyz/cloudberry/archive/images/info/precious-moments.jpg",
       "fallback": "https://art.adamsimms.xyz/cloudberry/archive/images/info/precious-moments.jpg",
-      "alt": "Precious Memories cabin on Pinchard’s Island",
-      "caption": "Precious Memories cabin"
+      "alt": "Precious Memories cabin: small red cabin with solar panel and flagpole on a grassy shore beside calm water, Pinchard’s Island, Newfoundland",
+      "caption": "Precious Memories cabin",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://art.adamsimms.xyz/cloudberry/archive/images/info/notebook.jpg",
       "fallback": "https://art.adamsimms.xyz/cloudberry/archive/images/info/notebook.jpg",
-      "alt": "Cloudberry project notebook",
-      "caption": "Project notebook"
+      "alt": "Small open notebook with purple handwritten notes and a wiring diagram on lichen-covered rock, Pinchard’s Island, Newfoundland",
+      "caption": "Project notebook",
+      "location": "Pinchard’s Island, Newfoundland"
     },
     {
       "src": "https://art.adamsimms.xyz/cloudberry/archive/images/info/cloudberry-system.jpg",
       "fallback": "https://art.adamsimms.xyz/cloudberry/archive/images/info/cloudberry-system.jpg",
-      "alt": "Cloudberry system diagram",
-      "caption": "System diagram: GoPro, Raspberry Pi, solar, and cellular upload"
+      "alt": "Diagram of a solar camera system: time-lapse controller, action camera, single-board computer, LTE modem, cloud hosting, waterproof case, Pinchard’s Island, Newfoundland",
+      "caption": "System diagram: GoPro, Raspberry Pi, solar, and cellular upload",
+      "location": "Pinchard’s Island, Newfoundland"
     }
   ]
 }

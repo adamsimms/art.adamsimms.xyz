@@ -3,23 +3,26 @@
     {
       "src": "https://media.adamsimms.xyz/work/driftwood/01.avif",
       "fallback": "https://media.adamsimms.xyz/work/driftwood/01.jpg",
-      "alt": "Driftwood kinetic installation, view 1",
+      "alt": "Pale weathered driftwood log suspended horizontally on thin wires against a white gallery wall, Montreal, Quebec",
       "caption": "Documentation",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1525974332152-9UVITHQ2IL33DXO39FZB/driftwood-01AS.png"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1525974332152-9UVITHQ2IL33DXO39FZB/driftwood-01AS.png",
+      "location": "Montreal, Quebec"
     },
     {
       "src": "https://media.adamsimms.xyz/work/driftwood/02.avif",
       "fallback": "https://media.adamsimms.xyz/work/driftwood/02.jpg",
-      "alt": "Driftwood kinetic installation, view 2",
+      "alt": "Weathered driftwood log hanging on wires in the corner of a white gallery with grey floor, Montreal, Quebec",
       "caption": "Documentation",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1525789811789-N36774DVVF6NHEA4L6IU/drfitwood-02AS.png"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1525789811789-N36774DVVF6NHEA4L6IU/drfitwood-02AS.png",
+      "location": "Montreal, Quebec"
     },
     {
       "src": "https://media.adamsimms.xyz/work/driftwood/03.avif",
       "fallback": "https://media.adamsimms.xyz/work/driftwood/03.jpg",
-      "alt": "Driftwood kinetic installation, view 3",
+      "alt": "Bleached driftwood log suspended at a slight angle above a grey gallery floor, Montreal, Quebec",
       "caption": "Documentation",
-      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1525789811986-1G990R052LWNOTRKA8LB/drfitwood-03AS.png"
+      "sourceUrl": "https://images.squarespace-cdn.com/content/v1/50e5fc10e4b0291e3b9b75c6/1525789811986-1G990R052LWNOTRKA8LB/drfitwood-03AS.png",
+      "location": "Montreal, Quebec"
     }
   ]
 }
