@@ -8,9 +8,9 @@
 		"tail": "wrangler tail"
 	},
 	"dependencies": {
-		"jose": "^6.3.0"
+		"jose": "^6.3.1"
 	},
 	"devDependencies": {
-		"wrangler": "^4.171.1"
+		"wrangler": "^4.177.0"
 	}
 }
